@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-en="Eventify - Home" data-ar="إيفنتيفاي - الرئيسية">Eventify - Home</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body data-page="index">
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success py-3 shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-white" href="index.html">
+        <img src="assets/img/logo.png" alt="Eventify Logo" width="40" class="me-2">
+        <span data-en="Eventify" data-ar="إيفنتيفاي">Eventify</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html" data-en="Home" data-ar="الرئيسية">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="events.html" data-en="Events" data-ar="الأحداث">Events</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html" data-en="About" data-ar="عنّا">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+          </li>
+          <li class="nav-item ms-2">
+            <button id="dark-toggle" class="btn btn-outline-light btn-sm me-2">🌙</button>
+            <button id="lang-toggle" class="btn btn-outline-light btn-sm">🇸🇦 العربية</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Hero Carousel ===== -->
+  <section id="hero" class="mt-3">
+    <div id="featuredEvents" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <img src="assets/img/h1.jpg" class="d-block w-100" alt="Music Festival">
+          <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+            <h2 class="fw-bold" data-en="Street Food Festival" data-ar="مهرجان الطعام الشارعي">Street Food Festival</h2>
+            <p data-en="Live performances by top Syrian and Arab artists under the stars."
+              data-ar="عروض حية من أفضل الفنانين السوريين والعرب تحت السماء">Live performances...</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="assets/img/h3.jpg" class="d-block w-100" alt="Sport Event">
+          <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+            <h2 class="fw-bold" data-en="City Marathon" data-ar="ماراثون المدينة">City Marathon</h2>
+            <p data-en="Run for health, unity, and joy through the streets of Damascus."
+              data-ar="اركض من أجل الصحة والوحدة والمرح في شوارع دمشق">Run for health...</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="assets/img/ev3.jpg" class="d-block w-100" alt="Market Visit">
+          <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+            <h2 class="fw-bold" data-en="Visit to Al-Bzourieh Market" data-ar="زيارة سوق البزورية">Visit to Al-Bzourieh
+              Market</h2>
+            <p data-en="Explore the flavors, herbs, and traditional Damascus fragrances."
+              data-ar="استكشف النكهات والأعشاب والعطور التقليدية في دمشق">Explore the flavors...</p>
+          </div>
+        </div>
+
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#featuredEvents" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#featuredEvents" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===== Categories ===== -->
+  <section class="py-5 text-center">
+    <div class="container">
+      <h2 class="mb-4 fw-bold text-success" data-en="Explore Categories" data-ar="استكشف الفئات">Explore Categories</h2>
+      <div class="row g-4">
+        <div class="col-6 col-md-3">
+          <button class="btn btn-outline-success w-100 category-btn" data-category="music" data-en="Music"
+            data-ar="موسيقى">Music</button>
+        </div>
+        <div class="col-6 col-md-3">
+          <button class="btn btn-outline-success w-100 category-btn" data-category="sport" data-en="Sport"
+            data-ar="رياضة">Sport</button>
+        </div>
+        <div class="col-6 col-md-3">
+          <button class="btn btn-outline-success w-100 category-btn" data-category="art" data-en="Art"
+            data-ar="فن">Art</button>
+        </div>
+        <div class="col-6 col-md-3">
+          <button class="btn btn-outline-success w-100 category-btn" data-category="family" data-en="Family"
+            data-ar="عائلة">Family</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Latest Events ===== -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-4 fw-bold text-success text-center" data-en="Latest Events" data-ar="آخر الأحداث">Latest Events</h2>
+      <div class="row g-4">
+
+        <!-- Event 1 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img src="assets/img/ev1.jpg" class="card-img-top" alt="Al-Azm Palace Tour">
+            <div class="card-body">
+              <h5 class="card-title" data-en='Cultural Tour: "Al-Azm Palace"' data-ar='جولة ثقافية: "قصر الأزم"'>
+                Cultural Tour: "Al-Azm Palace"</h5>
+              <p class="text-muted"><i class="fa-solid fa-calendar"></i> <span data-en="October 25, 2025"
+                  data-ar="25 أكتوبر 2025">October 25, 2025</span></p>
+              <p class="text-muted"><i class="fa-solid fa-location-dot"></i> <span data-en="Al-Azm Palace, Old Damascus"
+                  data-ar="قصر الأزم، دمشق القديمة">Al-Azm Palace, Old Damascus</span></p>
+              <p class="card-text"
+                data-en="Explore one of Damascus’s most beautiful historical palaces, admire its authentic architecture, and discover its story through time."
+                data-ar="استكشف واحدًا من أجمل القصور التاريخية في دمشق، وأعجب بالعمارة الأصيلة واكتشف قصته عبر الزمن">
+                Explore one of Damascus’s most beautiful...</p>
+              <p class="card-text"><strong data-en="Rating:" data-ar="التقييم:">Rating:</strong>
+                <i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i
+                  class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i
+                  class="far fa-star text-warning"></i>
+              </p>
+              <a href="./event.html" class="btn btn-success w-100" data-en="View Details" data-ar="عرض التفاصيل">View
+                Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img src="assets/img/ev2.jpg" class="card-img-top" alt="Street Food Festival">
+            <div class="card-body">
+              <h5 class="card-title" data-en='Street Food Festival: "Taste of Al-Jazmatiya"'
+                data-ar='مهرجان الطعام: "نكهات الجزمتية"'>Street Food Festival: "Taste of Al-Jazmatiya"</h5>
+              <p class="text-muted"><i class="fa-solid fa-calendar"></i> <span data-en="October 26, 2025"
+                  data-ar="26 أكتوبر 2025">October 26, 2025</span></p>
+              <p class="text-muted"><i class="fa-solid fa-location-dot"></i> <span
+                  data-en="Al-Jazmatiya Market, Al-Midan" data-ar="سوق الجزمتية، الميدان">Al-Jazmatiya Market,
+                  Al-Midan</span></p>
+              <p class="card-text"
+                data-en="Discover the flavors of Damascus through this vibrant food festival featuring traditional Syrian sweets and authentic street food."
+                data-ar="اكتشف نكهات دمشق من خلال هذا المهرجان النابض بالحياة الذي يقدم الحلويات السورية التقليدية والطعام الشارعي الأصيل">
+                Discover the flavors...</p>
+              <p class="card-text"><strong data-en="Rating:" data-ar="التقييم:">Rating:</strong>
+                <i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i
+                  class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i
+                  class="far fa-star text-warning"></i>
+              </p>
+              <a href="./event.html" class="btn btn-success w-100" data-en="View Details" data-ar="عرض التفاصيل">View
+                Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 3 -->
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img src="assets/img/ev3.jpg" class="card-img-top" alt="Al-Bzourieh Market Tour">
+            <div class="card-body">
+              <h5 class="card-title" data-en='Cultural Walk: "Al-Bzourieh Market"'
+                data-ar='جولة ثقافية: "سوق البزورية"'>Cultural Walk: "Al-Bzourieh Market"</h5>
+              <p class="text-muted"><i class="fa-solid fa-calendar"></i> <span data-en="October 28, 2025"
+                  data-ar="28 أكتوبر 2025">October 28, 2025</span></p>
+              <p class="text-muted"><i class="fa-solid fa-location-dot"></i> <span
+                  data-en="Near Umayyad Mosque, Old Damascus" data-ar="قرب الجامع الأموي، دمشق القديمة">Near Umayyad
+                  Mosque, Old Damascus</span></p>
+              <p class="card-text"
+                data-en="Join a walking tour through one of Syria’s oldest spice markets, famous for its herbs, teas, and traditional Damascus fragrances."
+                data-ar="انضم إلى جولة سيرًا على الأقدام في واحد من أقدم أسواق التوابل في سوريا، المشهور بالأعشاب والشاي والعطور التقليدية">
+                Join a walking tour...</p>
+              <p class="card-text"><strong data-en="Rating:" data-ar="التقييم:">Rating:</strong>
+                <i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i
+                  class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i
+                  class="far fa-star text-warning"></i>
+              </p>
+              <a href="./event.html" class="btn btn-success w-100" data-en="View Details" data-ar="عرض التفاصيل">View
+                Details</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Team Section ===== -->
+  <section class="py-5 text-center">
+    <div class="row justify-content-center g-4">
+      <div class="col-6 col-md-3 text-center">
+        <img src="./assets/img/p1.jpg" alt="Batool Al-Salh" class="rounded-circle thumb-circle mx-auto d-block"
+          width="120" height="120">
+        <h5 class="mt-3 mb-0" data-en="Batool Al-Salh" data-ar="بتول الصالح">Batool Al-Salh</h5>
+        <p class="text-muted small" data-en="Front-End Developer" data-ar="307490">307490</p>
+      </div>
+      <div class="col-6 col-md-3 text-center">
+        <img src="./assets/img/p2.jpg" alt="Alaa shikh bakri" class="rounded-circle thumb-circle mx-auto d-block"
+          width="120" height="120">
+        <h5 class="mt-3 mb-0" data-en="Alaa shikh bakri" data-ar="الاء شيخ بكري">Alaa shikh bakri</h5>
+        <p class="text-muted small" data-en="Event Coordinator" data-ar="292320">292320</p>
+      </div>
+      <div class="col-6 col-md-3 text-center">
+        <img src="./assets/img/p3.jpg" alt="farah jneed" class="rounded-circle thumb-circle mx-auto d-block" width="120"
+          height="120">
+        <h5 class="mt-3 mb-0" data-en="Farah Jneed" data-ar="فرح جنيد">Farah Jneed</h5>
+        <p class="text-muted small" data-en="Communication Officer" data-ar="303579">303579</p>
+      </div>
+      <div class="col-md-3 text-center">
+        <img src="./assets/img/p4.jpg" alt="sarah ashour" class="rounded-circle thumb-circle mx-auto d-block"
+          width="120" height="120">
+        <h5 class="mt-3 mb-0" data-en="Sarah Ashour" data-ar="سارة عاشور">Sarah Ashour</h5>
+        <p class="text-muted small" data-en="Content Coordinator" data-ar="293434">293434</p>
+      </div>
+      <div class="col-md-3 text-center">
+        <img src="./assets/img/p5.jpg" alt="aya taki aldeen" class="rounded-circle thumb-circle mx-auto d-block"
+          width="120" height="120">
+        <h5 class="mt-3 mb-0" data-en="Aya Taki Aldeen" data-ar="آية تقي الدين">Aya Taki Aldeen</h5>
+        <p class="text-muted small" data-en="Web Designer" data-ar="295382">295382</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="bg-dark text-light pt-5 pb-3 mt-5">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <h5 class="text-success fw-bold mb-3" data-en="🎯 About the Events Guide" data-ar="🎯 عن دليل الفعاليات">🎯
+            About the Events Guide</h5>
+          <p class="small"
+            data-en="An online platform connecting the community with cultural, artistic, and sports events in Syria, encouraging participation and positive engagement."
+            data-ar="منصة إلكترونية تربط المجتمع بالفعاليات الثقافية والفنية والرياضية في سوريا، وتشجع على المشاركة والتفاعل الإيجابي.">
+            An online platform...</p>
+        </div>
+
+        <div class="col-md-2">
+          <h6 class="text-success fw-bold mb-3" data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h6>
+          <ul class="list-unstyled small">
+            <li><a href="index.html" class="text-light text-decoration-none" data-en="Home" data-ar="الرئيسية">Home</a>
+            </li>
+            <li><a href="events.html" class="text-light text-decoration-none" data-en="Events"
+                data-ar="الفعاليات">Events</a></li>
+            <li><a href="about.html" class="text-light text-decoration-none" data-en="About" data-ar="عنّا">About</a>
+            </li>
+            <li><a href="contact.html" class="text-light text-decoration-none" data-en="Contact"
+                data-ar="تواصل معنا">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3">
+          <h6 class="text-success fw-bold mb-3" data-en="📞 Contact Us" data-ar="📞 تواصل معنا">📞 Contact Us</h6>
+          <ul class="list-unstyled small">
+            <li><i class="bi bi-envelope text-success"></i> info@sy-events.com</li>
+            <li><i class="bi bi-geo-alt text-success"></i> Damascus, Syria</li>
+          </ul>
+          <div class="mt-2">
+            <a href="#" class="text-success me-2"><i class="bi bi-facebook fs-5"></i></a>
+            <a href="#" class="text-success me-2"><i class="bi bi-instagram fs-5"></i></a>
+            <a href="#" class="text-success me-2"><i class="bi bi-twitter fs-5"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <h6 class="text-success fw-bold mb-3" data-en="📰 Newsletter" data-ar="📰 النشرة الإخبارية">📰 Newsletter</h6>
+          <form>
+            <div class="input-group">
+              <input type="email" class="form-control form-control-sm bg-dark text-light border-success"
+                placeholder="Enter your email" data-en="Enter your email" data-ar="أدخل بريدك الإلكتروني">
+              <button class="btn btn-success btn-sm" type="submit" data-en="Subscribe"
+                data-ar="اشترك">Subscribe</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <hr class="border-success mt-4">
+      <div class="text-center small">
+        <p class="mb-0" data-en="© 2025 Syrian Events Guide | All rights reserved"
+          data-ar="© 2025 دليل الفعاليات السوري | جميع الحقوق محفوظة">© 2025 Syrian Events Guide | All rights reserved
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Scripts (ترتيب صحيح) ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/i18n.js"></script> <!-- تبديل اللغة + RTL/LTR + الخط + Dark -->
+  <script src="assets/js/main.js"></script> <!-- سكربتات الصفحة العامة (إن وُجدت) -->
+</body>
+
+</html>

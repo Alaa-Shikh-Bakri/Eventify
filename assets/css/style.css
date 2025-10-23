@@ -1,0 +1,192 @@
+:root{
+  --font-ar: "Cairo", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-en: "Poppins", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+html[lang="ar"] body{ font-family: var(--font-ar); }
+html[lang="en"] body{ font-family: var(--font-en); }
+
+/* دعم بعض مرافقات Bootstrap عند RTL */
+body.rtl .ms-auto{ margin-right: auto !important; margin-left: 0 !important; }
+body.rtl .me-auto{ margin-left: auto !important; margin-right: 0 !important; }
+
+/* مثال لعكس سهم اتجاهي */
+html[dir="rtl"] .icon-arrow{ transform: scaleX(-1); }
+
+
+/* عند الاتجاه RTL، عدّل بعض هوامش Bootstrap الشائعة إن احتجت */
+body.rtl .ms-auto {
+  margin-right: auto !important;
+  margin-left: 0 !important;
+}
+body.rtl .me-auto {
+  margin-left: auto !important;
+  margin-right: 0 !important;
+}
+
+/* ===== الأساسيات ===== */
+body {
+  font-family: "Cairo", sans-serif;
+  background-color: #f8f9fa;
+  color: #50b440;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background-color: #3f8719 !important;
+}
+.navbar-brand img {
+  border-radius: 50%;
+}
+.nav-link {
+  color: #fff !important;
+  font-weight: 500;
+}
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* ===== Hero Section ===== */
+#hero img {
+  width: 100%;
+  height: 500px; /* كانت 480px — رفعناها لتحسين وضوح الصورة */
+  object-fit: cover; /* يملأ الصورة بدون تشويه */
+  border-radius: 15px;
+  filter: brightness(95%); /* تعتيم خفيف لتحسين تباين النص */
+  transition: transform 0.6s ease, filter 0.3s ease;
+}
+
+#hero img:hover {
+  transform: scale(1.03); /* تكبير بسيط عند المرور */
+  filter: brightness(100%);
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.55); /* شفافية أنعم */
+  padding: 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px); /* يعطي لمسة زجاجية ناعمة */
+}
+
+@media (max-width: 768px) {
+  #hero img {
+    height: 420px; /* أصغر للموبايل */
+  }
+  .carousel-caption {
+    font-size: 0.9rem;
+    padding: 12px;
+  }
+}
+
+/* ===== التصنيفات ===== */
+.category-btn {
+  border-radius: 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.category-btn.active,
+.category-btn:hover {
+  background-color: #558719;
+  color: white;
+}
+
+/* ===== كروت الفعاليات ===== */
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* ===== تقييم النجوم ===== */
+.rating i {
+  color: #ffc107; /* لون النجوم الذهبي */
+  margin-right: 2px;
+  transition: transform 0.2s;
+}
+.rating i:hover {
+  transform: scale(1.2);
+}
+.rating span {
+  font-size: 0.9rem;
+}
+
+/* ===== قسم الفريق ===== */
+#team img {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 3px solid #801987;
+}
+#team h5 {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #7a1987;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+}
+footer a {
+  color: #fff;
+  transition: color 0.3s;
+}
+footer a:hover {
+  color: #ffc107;
+}
+footer img {
+  border-radius: 50%;
+}
+
+/* ===== متجاوب (Responsive) ===== */
+@media (max-width: 768px) {
+  #hero img {
+    height: 300px;
+  }
+}
+/* ===== Dark Mode Styles ===== */
+body[data-theme="dark"] {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body[data-theme="dark"] .navbar {
+  background-color: #0a3d2e !important;
+}
+
+body[data-theme="dark"] .card {
+  background-color: #1e1e1e;
+  color: #ddd;
+}
+
+body[data-theme="dark"] .bg-light {
+  background-color: #1a1a1a !important;
+}
+
+body[data-theme="dark"] footer {
+  background-color: #0d0d0d !important;
+  color: #ccc;
+}
+
+body[data-theme="dark"] .btn-outline-light {
+  border-color: #ccc;
+  color: #ccc;
+}
+
+body[data-theme="dark"] .btn-outline-light:hover {
+  background-color: #ccc;
+  color: #000;
+}
